@@ -1,0 +1,28 @@
+[
+  {
+    "id": "reddit",
+    "name": "Reddit",
+    "status": "demo",
+    "description": "Posts and threaded comments from public subreddits.",
+    "collects": [
+      "Posts",
+      "Comments",
+      "Upvotes",
+      "Subreddit"
+    ],
+    "color": "#FF4500"
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok",
+    "status": "demo",
+    "description": "Video captions, hashtags and comment text (no video or audio).",
+    "collects": [
+      "Captions",
+      "Hashtags",
+      "Comments",
+      "Views & likes"
+    ],
+    "color": "#111111"
+  }
+]

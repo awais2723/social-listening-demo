@@ -1,0 +1,2674 @@
+{
+ "generatedAt": "2026-12-19T09:37:00.000Z",
+ "runs": [
+  {
+   "id": "run_005k",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-19T08:38:26.000Z",
+   "status": "success",
+   "itemsFound": 40,
+   "newItems": 35,
+   "duplicates": 5,
+   "durationMs": 14635
+  },
+  {
+   "id": "run_005j",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-19T07:37:16.000Z",
+   "status": "success",
+   "itemsFound": 21,
+   "newItems": 16,
+   "duplicates": 5,
+   "durationMs": 111204
+  },
+  {
+   "id": "run_005i",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-19T06:38:09.000Z",
+   "status": "success",
+   "itemsFound": 36,
+   "newItems": 30,
+   "duplicates": 6,
+   "durationMs": 131158
+  },
+  {
+   "id": "run_005h",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-19T05:37:36.000Z",
+   "status": "success",
+   "itemsFound": 15,
+   "newItems": 11,
+   "duplicates": 4,
+   "durationMs": 29830
+  },
+  {
+   "id": "run_005g",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-19T04:37:41.000Z",
+   "status": "success",
+   "itemsFound": 39,
+   "newItems": 33,
+   "duplicates": 6,
+   "durationMs": 46814
+  },
+  {
+   "id": "run_0070",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-19T03:38:17.000Z",
+   "status": "failed",
+   "itemsFound": 2,
+   "newItems": 2,
+   "duplicates": 0,
+   "durationMs": 21118,
+   "error": "Authentication with source expired — reconnect required"
+  },
+  {
+   "id": "run_001k",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-19T03:38:11.000Z",
+   "status": "success",
+   "itemsFound": 108,
+   "newItems": 79,
+   "duplicates": 29,
+   "durationMs": 87883
+  },
+  {
+   "id": "run_005f",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-19T03:38:07.000Z",
+   "status": "success",
+   "itemsFound": 16,
+   "newItems": 12,
+   "duplicates": 4,
+   "durationMs": 111992
+  },
+  {
+   "id": "run_005e",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-19T02:37:55.000Z",
+   "status": "success",
+   "itemsFound": 26,
+   "newItems": 24,
+   "duplicates": 2,
+   "durationMs": 115538
+  },
+  {
+   "id": "run_005d",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-19T01:38:05.000Z",
+   "status": "success",
+   "itemsFound": 10,
+   "newItems": 8,
+   "duplicates": 2,
+   "durationMs": 29171
+  },
+  {
+   "id": "run_005c",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-19T00:37:22.000Z",
+   "status": "failed",
+   "itemsFound": 0,
+   "newItems": 0,
+   "duplicates": 0,
+   "durationMs": 16193,
+   "error": "Source rate limit reached, will retry next run"
+  },
+  {
+   "id": "run_005b",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T23:37:43.000Z",
+   "status": "failed",
+   "itemsFound": 0,
+   "newItems": 0,
+   "duplicates": 0,
+   "durationMs": 28606,
+   "error": "Upstream returned 503 Service Unavailable"
+  },
+  {
+   "id": "run_005a",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T22:38:07.000Z",
+   "status": "success",
+   "itemsFound": 29,
+   "newItems": 21,
+   "duplicates": 8,
+   "durationMs": 123065
+  },
+  {
+   "id": "run_0059",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T21:37:57.000Z",
+   "status": "failed",
+   "itemsFound": 5,
+   "newItems": 5,
+   "duplicates": 0,
+   "durationMs": 10561,
+   "error": "Source rate limit reached, will retry next run"
+  },
+  {
+   "id": "run_001j",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-18T21:37:12.000Z",
+   "status": "success",
+   "itemsFound": 108,
+   "newItems": 87,
+   "duplicates": 21,
+   "durationMs": 57971
+  },
+  {
+   "id": "run_006z",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-18T21:37:07.000Z",
+   "status": "success",
+   "itemsFound": 130,
+   "newItems": 118,
+   "duplicates": 12,
+   "durationMs": 56849
+  },
+  {
+   "id": "run_0058",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T20:37:55.000Z",
+   "status": "success",
+   "itemsFound": 39,
+   "newItems": 34,
+   "duplicates": 5,
+   "durationMs": 63561
+  },
+  {
+   "id": "run_0057",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T19:38:19.000Z",
+   "status": "success",
+   "itemsFound": 31,
+   "newItems": 28,
+   "duplicates": 3,
+   "durationMs": 49508
+  },
+  {
+   "id": "run_0056",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T18:37:39.000Z",
+   "status": "success",
+   "itemsFound": 19,
+   "newItems": 16,
+   "duplicates": 3,
+   "durationMs": 138068
+  },
+  {
+   "id": "run_0055",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T17:37:47.000Z",
+   "status": "success",
+   "itemsFound": 10,
+   "newItems": 8,
+   "duplicates": 2,
+   "durationMs": 106467
+  },
+  {
+   "id": "run_0054",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T16:38:11.000Z",
+   "status": "success",
+   "itemsFound": 26,
+   "newItems": 20,
+   "duplicates": 6,
+   "durationMs": 83869
+  },
+  {
+   "id": "run_006y",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-18T15:38:07.000Z",
+   "status": "success",
+   "itemsFound": 40,
+   "newItems": 35,
+   "duplicates": 5,
+   "durationMs": 132938
+  },
+  {
+   "id": "run_0053",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T15:37:29.000Z",
+   "status": "success",
+   "itemsFound": 29,
+   "newItems": 21,
+   "duplicates": 8,
+   "durationMs": 63308
+  },
+  {
+   "id": "run_001i",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-18T15:37:25.000Z",
+   "status": "success",
+   "itemsFound": 58,
+   "newItems": 49,
+   "duplicates": 9,
+   "durationMs": 116875
+  },
+  {
+   "id": "run_0052",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T14:38:18.000Z",
+   "status": "success",
+   "itemsFound": 31,
+   "newItems": 25,
+   "duplicates": 6,
+   "durationMs": 41683
+  },
+  {
+   "id": "run_0051",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T13:37:28.000Z",
+   "status": "success",
+   "itemsFound": 34,
+   "newItems": 29,
+   "duplicates": 5,
+   "durationMs": 72862
+  },
+  {
+   "id": "run_0050",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T12:37:38.000Z",
+   "status": "success",
+   "itemsFound": 10,
+   "newItems": 7,
+   "duplicates": 3,
+   "durationMs": 88351
+  },
+  {
+   "id": "run_004z",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T11:37:45.000Z",
+   "status": "success",
+   "itemsFound": 34,
+   "newItems": 28,
+   "duplicates": 6,
+   "durationMs": 121952
+  },
+  {
+   "id": "run_004y",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T10:37:26.000Z",
+   "status": "success",
+   "itemsFound": 15,
+   "newItems": 11,
+   "duplicates": 4,
+   "durationMs": 53047
+  },
+  {
+   "id": "run_004x",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T09:38:13.000Z",
+   "status": "success",
+   "itemsFound": 26,
+   "newItems": 20,
+   "duplicates": 6,
+   "durationMs": 49505
+  },
+  {
+   "id": "run_006x",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-18T09:38:13.000Z",
+   "status": "success",
+   "itemsFound": 32,
+   "newItems": 26,
+   "duplicates": 6,
+   "durationMs": 114868
+  },
+  {
+   "id": "run_001h",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-18T09:38:07.000Z",
+   "status": "success",
+   "itemsFound": 121,
+   "newItems": 95,
+   "duplicates": 26,
+   "durationMs": 71768
+  },
+  {
+   "id": "run_004w",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T08:37:01.000Z",
+   "status": "success",
+   "itemsFound": 13,
+   "newItems": 11,
+   "duplicates": 2,
+   "durationMs": 109500
+  },
+  {
+   "id": "run_004v",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T07:37:43.000Z",
+   "status": "success",
+   "itemsFound": 10,
+   "newItems": 8,
+   "duplicates": 2,
+   "durationMs": 107647
+  },
+  {
+   "id": "run_004u",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T06:38:25.000Z",
+   "status": "success",
+   "itemsFound": 9,
+   "newItems": 8,
+   "duplicates": 1,
+   "durationMs": 66282
+  },
+  {
+   "id": "run_004t",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T05:37:12.000Z",
+   "status": "success",
+   "itemsFound": 39,
+   "newItems": 28,
+   "duplicates": 11,
+   "durationMs": 106004
+  },
+  {
+   "id": "run_004s",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T04:37:32.000Z",
+   "status": "success",
+   "itemsFound": 9,
+   "newItems": 7,
+   "duplicates": 2,
+   "durationMs": 12458
+  },
+  {
+   "id": "run_006w",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-18T03:38:19.000Z",
+   "status": "success",
+   "itemsFound": 46,
+   "newItems": 33,
+   "duplicates": 13,
+   "durationMs": 90835
+  },
+  {
+   "id": "run_001g",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-18T03:37:23.000Z",
+   "status": "success",
+   "itemsFound": 57,
+   "newItems": 50,
+   "duplicates": 7,
+   "durationMs": 64908
+  },
+  {
+   "id": "run_004r",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T03:37:08.000Z",
+   "status": "success",
+   "itemsFound": 29,
+   "newItems": 21,
+   "duplicates": 8,
+   "durationMs": 95172
+  },
+  {
+   "id": "run_004q",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T02:38:08.000Z",
+   "status": "success",
+   "itemsFound": 21,
+   "newItems": 17,
+   "duplicates": 4,
+   "durationMs": 43484
+  },
+  {
+   "id": "run_004p",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T01:37:38.000Z",
+   "status": "failed",
+   "itemsFound": 2,
+   "newItems": 2,
+   "duplicates": 0,
+   "durationMs": 24847,
+   "error": "Source rate limit reached, will retry next run"
+  },
+  {
+   "id": "run_004o",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-18T00:37:59.000Z",
+   "status": "success",
+   "itemsFound": 31,
+   "newItems": 27,
+   "duplicates": 4,
+   "durationMs": 58934
+  },
+  {
+   "id": "run_004n",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T23:38:14.000Z",
+   "status": "success",
+   "itemsFound": 34,
+   "newItems": 28,
+   "duplicates": 6,
+   "durationMs": 73403
+  },
+  {
+   "id": "run_004m",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T22:37:45.000Z",
+   "status": "success",
+   "itemsFound": 14,
+   "newItems": 10,
+   "duplicates": 4,
+   "durationMs": 134298
+  },
+  {
+   "id": "run_006v",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-17T21:37:59.000Z",
+   "status": "success",
+   "itemsFound": 59,
+   "newItems": 41,
+   "duplicates": 18,
+   "durationMs": 69837
+  },
+  {
+   "id": "run_004l",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T21:37:08.000Z",
+   "status": "success",
+   "itemsFound": 27,
+   "newItems": 22,
+   "duplicates": 5,
+   "durationMs": 60114
+  },
+  {
+   "id": "run_001f",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-17T21:37:04.000Z",
+   "status": "failed",
+   "itemsFound": 4,
+   "newItems": 4,
+   "duplicates": 0,
+   "durationMs": 23530,
+   "error": "Partial results: comment pagination token expired"
+  },
+  {
+   "id": "run_004k",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T20:37:02.000Z",
+   "status": "success",
+   "itemsFound": 35,
+   "newItems": 27,
+   "duplicates": 8,
+   "durationMs": 48714
+  },
+  {
+   "id": "run_004j",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T19:38:15.000Z",
+   "status": "failed",
+   "itemsFound": 0,
+   "newItems": 0,
+   "duplicates": 0,
+   "durationMs": 17414,
+   "error": "Partial results: comment pagination token expired"
+  },
+  {
+   "id": "run_004i",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T18:37:53.000Z",
+   "status": "success",
+   "itemsFound": 9,
+   "newItems": 6,
+   "duplicates": 3,
+   "durationMs": 15980
+  },
+  {
+   "id": "run_004h",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T17:37:39.000Z",
+   "status": "failed",
+   "itemsFound": 5,
+   "newItems": 5,
+   "duplicates": 0,
+   "durationMs": 7035,
+   "error": "Source rate limit reached, will retry next run"
+  },
+  {
+   "id": "run_004g",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T16:37:04.000Z",
+   "status": "success",
+   "itemsFound": 29,
+   "newItems": 23,
+   "duplicates": 6,
+   "durationMs": 91284
+  },
+  {
+   "id": "run_006u",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-17T15:38:11.000Z",
+   "status": "failed",
+   "itemsFound": 1,
+   "newItems": 1,
+   "duplicates": 0,
+   "durationMs": 17459,
+   "error": "Partial results: comment pagination token expired"
+  },
+  {
+   "id": "run_004f",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T15:37:32.000Z",
+   "status": "success",
+   "itemsFound": 26,
+   "newItems": 24,
+   "duplicates": 2,
+   "durationMs": 40792
+  },
+  {
+   "id": "run_001e",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-17T15:37:12.000Z",
+   "status": "success",
+   "itemsFound": 80,
+   "newItems": 59,
+   "duplicates": 21,
+   "durationMs": 57599
+  },
+  {
+   "id": "run_004e",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T14:38:30.000Z",
+   "status": "success",
+   "itemsFound": 9,
+   "newItems": 8,
+   "duplicates": 1,
+   "durationMs": 121126
+  },
+  {
+   "id": "run_004d",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T13:38:27.000Z",
+   "status": "success",
+   "itemsFound": 11,
+   "newItems": 10,
+   "duplicates": 1,
+   "durationMs": 68548
+  },
+  {
+   "id": "run_004c",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T12:37:17.000Z",
+   "status": "success",
+   "itemsFound": 26,
+   "newItems": 19,
+   "duplicates": 7,
+   "durationMs": 61790
+  },
+  {
+   "id": "run_004b",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T11:38:03.000Z",
+   "status": "success",
+   "itemsFound": 25,
+   "newItems": 21,
+   "duplicates": 4,
+   "durationMs": 109915
+  },
+  {
+   "id": "run_004a",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T10:37:41.000Z",
+   "status": "success",
+   "itemsFound": 27,
+   "newItems": 21,
+   "duplicates": 6,
+   "durationMs": 125599
+  },
+  {
+   "id": "run_007d",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-17T09:38:25.000Z",
+   "status": "success",
+   "itemsFound": 127,
+   "newItems": 113,
+   "duplicates": 14,
+   "durationMs": 78670
+  },
+  {
+   "id": "run_006t",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-17T09:38:11.000Z",
+   "status": "success",
+   "itemsFound": 44,
+   "newItems": 33,
+   "duplicates": 11,
+   "durationMs": 60690
+  },
+  {
+   "id": "run_0049",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T09:37:45.000Z",
+   "status": "success",
+   "itemsFound": 40,
+   "newItems": 36,
+   "duplicates": 4,
+   "durationMs": 65140
+  },
+  {
+   "id": "run_001d",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-17T09:37:38.000Z",
+   "status": "success",
+   "itemsFound": 143,
+   "newItems": 119,
+   "duplicates": 24,
+   "durationMs": 101708
+  },
+  {
+   "id": "run_0048",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T08:37:40.000Z",
+   "status": "success",
+   "itemsFound": 15,
+   "newItems": 14,
+   "duplicates": 1,
+   "durationMs": 19004
+  },
+  {
+   "id": "run_0047",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T07:38:15.000Z",
+   "status": "success",
+   "itemsFound": 31,
+   "newItems": 23,
+   "duplicates": 8,
+   "durationMs": 78740
+  },
+  {
+   "id": "run_0046",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T06:37:00.000Z",
+   "status": "success",
+   "itemsFound": 36,
+   "newItems": 33,
+   "duplicates": 3,
+   "durationMs": 18289
+  },
+  {
+   "id": "run_0045",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T05:37:32.000Z",
+   "status": "success",
+   "itemsFound": 14,
+   "newItems": 13,
+   "duplicates": 1,
+   "durationMs": 88814
+  },
+  {
+   "id": "run_0044",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T04:37:00.000Z",
+   "status": "success",
+   "itemsFound": 17,
+   "newItems": 15,
+   "duplicates": 2,
+   "durationMs": 23025
+  },
+  {
+   "id": "run_001c",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-17T03:38:28.000Z",
+   "status": "success",
+   "itemsFound": 80,
+   "newItems": 64,
+   "duplicates": 16,
+   "durationMs": 46022
+  },
+  {
+   "id": "run_006s",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-17T03:37:56.000Z",
+   "status": "success",
+   "itemsFound": 104,
+   "newItems": 95,
+   "duplicates": 9,
+   "durationMs": 43038
+  },
+  {
+   "id": "run_0043",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T03:37:44.000Z",
+   "status": "success",
+   "itemsFound": 9,
+   "newItems": 8,
+   "duplicates": 1,
+   "durationMs": 50501
+  },
+  {
+   "id": "run_0042",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T02:37:26.000Z",
+   "status": "success",
+   "itemsFound": 9,
+   "newItems": 7,
+   "duplicates": 2,
+   "durationMs": 16049
+  },
+  {
+   "id": "run_0041",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T01:38:17.000Z",
+   "status": "success",
+   "itemsFound": 13,
+   "newItems": 11,
+   "duplicates": 2,
+   "durationMs": 102180
+  },
+  {
+   "id": "run_0040",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-17T00:37:56.000Z",
+   "status": "success",
+   "itemsFound": 21,
+   "newItems": 17,
+   "duplicates": 4,
+   "durationMs": 139194
+  },
+  {
+   "id": "run_003z",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T23:37:03.000Z",
+   "status": "success",
+   "itemsFound": 26,
+   "newItems": 20,
+   "duplicates": 6,
+   "durationMs": 95599
+  },
+  {
+   "id": "run_003y",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T22:37:44.000Z",
+   "status": "success",
+   "itemsFound": 15,
+   "newItems": 13,
+   "duplicates": 2,
+   "durationMs": 73612
+  },
+  {
+   "id": "run_001b",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-16T21:38:08.000Z",
+   "status": "success",
+   "itemsFound": 149,
+   "newItems": 135,
+   "duplicates": 14,
+   "durationMs": 122611
+  },
+  {
+   "id": "run_006r",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-16T21:37:52.000Z",
+   "status": "success",
+   "itemsFound": 84,
+   "newItems": 66,
+   "duplicates": 18,
+   "durationMs": 19953
+  },
+  {
+   "id": "run_003x",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T21:37:51.000Z",
+   "status": "success",
+   "itemsFound": 12,
+   "newItems": 10,
+   "duplicates": 2,
+   "durationMs": 106599
+  },
+  {
+   "id": "run_003w",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T20:37:32.000Z",
+   "status": "success",
+   "itemsFound": 30,
+   "newItems": 21,
+   "duplicates": 9,
+   "durationMs": 15973
+  },
+  {
+   "id": "run_003v",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T19:37:35.000Z",
+   "status": "success",
+   "itemsFound": 39,
+   "newItems": 28,
+   "duplicates": 11,
+   "durationMs": 21819
+  },
+  {
+   "id": "run_003u",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T18:38:16.000Z",
+   "status": "success",
+   "itemsFound": 11,
+   "newItems": 10,
+   "duplicates": 1,
+   "durationMs": 53208
+  },
+  {
+   "id": "run_003t",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T17:38:01.000Z",
+   "status": "success",
+   "itemsFound": 26,
+   "newItems": 22,
+   "duplicates": 4,
+   "durationMs": 22990
+  },
+  {
+   "id": "run_003s",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T16:37:13.000Z",
+   "status": "failed",
+   "itemsFound": 4,
+   "newItems": 4,
+   "duplicates": 0,
+   "durationMs": 27145,
+   "error": "Request timed out after 30s while fetching page 4"
+  },
+  {
+   "id": "run_003r",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T15:38:26.000Z",
+   "status": "success",
+   "itemsFound": 10,
+   "newItems": 9,
+   "duplicates": 1,
+   "durationMs": 125468
+  },
+  {
+   "id": "run_001a",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-16T15:38:04.000Z",
+   "status": "success",
+   "itemsFound": 136,
+   "newItems": 115,
+   "duplicates": 21,
+   "durationMs": 81776
+  },
+  {
+   "id": "run_006q",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-16T15:37:19.000Z",
+   "status": "success",
+   "itemsFound": 109,
+   "newItems": 81,
+   "duplicates": 28,
+   "durationMs": 99448
+  },
+  {
+   "id": "run_003q",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T14:37:43.000Z",
+   "status": "success",
+   "itemsFound": 32,
+   "newItems": 29,
+   "duplicates": 3,
+   "durationMs": 31747
+  },
+  {
+   "id": "run_003p",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T13:37:28.000Z",
+   "status": "success",
+   "itemsFound": 22,
+   "newItems": 18,
+   "duplicates": 4,
+   "durationMs": 46259
+  },
+  {
+   "id": "run_003o",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T12:38:15.000Z",
+   "status": "success",
+   "itemsFound": 39,
+   "newItems": 30,
+   "duplicates": 9,
+   "durationMs": 90105
+  },
+  {
+   "id": "run_003n",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T11:37:03.000Z",
+   "status": "success",
+   "itemsFound": 27,
+   "newItems": 24,
+   "duplicates": 3,
+   "durationMs": 114635
+  },
+  {
+   "id": "run_003m",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T10:38:24.000Z",
+   "status": "success",
+   "itemsFound": 10,
+   "newItems": 8,
+   "duplicates": 2,
+   "durationMs": 135754
+  },
+  {
+   "id": "run_0019",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-16T09:37:50.000Z",
+   "status": "success",
+   "itemsFound": 112,
+   "newItems": 80,
+   "duplicates": 32,
+   "durationMs": 100114
+  },
+  {
+   "id": "run_007c",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-16T09:37:45.000Z",
+   "status": "success",
+   "itemsFound": 478,
+   "newItems": 447,
+   "duplicates": 31,
+   "durationMs": 22974
+  },
+  {
+   "id": "run_005w",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-16T09:37:21.000Z",
+   "status": "success",
+   "itemsFound": 466,
+   "newItems": 351,
+   "duplicates": 115,
+   "durationMs": 68871
+  },
+  {
+   "id": "run_003l",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T09:37:14.000Z",
+   "status": "success",
+   "itemsFound": 11,
+   "newItems": 10,
+   "duplicates": 1,
+   "durationMs": 15782
+  },
+  {
+   "id": "run_006p",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-16T09:37:03.000Z",
+   "status": "success",
+   "itemsFound": 90,
+   "newItems": 73,
+   "duplicates": 17,
+   "durationMs": 80107
+  },
+  {
+   "id": "run_003k",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T08:37:00.000Z",
+   "status": "success",
+   "itemsFound": 19,
+   "newItems": 15,
+   "duplicates": 4,
+   "durationMs": 110524
+  },
+  {
+   "id": "run_003j",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T07:37:03.000Z",
+   "status": "success",
+   "itemsFound": 11,
+   "newItems": 9,
+   "duplicates": 2,
+   "durationMs": 127285
+  },
+  {
+   "id": "run_003i",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T06:37:16.000Z",
+   "status": "success",
+   "itemsFound": 30,
+   "newItems": 22,
+   "duplicates": 8,
+   "durationMs": 84536
+  },
+  {
+   "id": "run_003h",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T05:37:48.000Z",
+   "status": "success",
+   "itemsFound": 28,
+   "newItems": 20,
+   "duplicates": 8,
+   "durationMs": 43833
+  },
+  {
+   "id": "run_003g",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T04:38:13.000Z",
+   "status": "success",
+   "itemsFound": 15,
+   "newItems": 12,
+   "duplicates": 3,
+   "durationMs": 27136
+  },
+  {
+   "id": "run_003f",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T03:38:24.000Z",
+   "status": "success",
+   "itemsFound": 16,
+   "newItems": 12,
+   "duplicates": 4,
+   "durationMs": 79471
+  },
+  {
+   "id": "run_0018",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-16T03:38:15.000Z",
+   "status": "success",
+   "itemsFound": 136,
+   "newItems": 122,
+   "duplicates": 14,
+   "durationMs": 71581
+  },
+  {
+   "id": "run_006o",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-16T03:37:43.000Z",
+   "status": "success",
+   "itemsFound": 139,
+   "newItems": 116,
+   "duplicates": 23,
+   "durationMs": 17912
+  },
+  {
+   "id": "run_003e",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T02:37:23.000Z",
+   "status": "success",
+   "itemsFound": 17,
+   "newItems": 14,
+   "duplicates": 3,
+   "durationMs": 56754
+  },
+  {
+   "id": "run_003d",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T01:37:26.000Z",
+   "status": "success",
+   "itemsFound": 13,
+   "newItems": 12,
+   "duplicates": 1,
+   "durationMs": 127080
+  },
+  {
+   "id": "run_003c",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-16T00:37:05.000Z",
+   "status": "success",
+   "itemsFound": 11,
+   "newItems": 9,
+   "duplicates": 2,
+   "durationMs": 89734
+  },
+  {
+   "id": "run_003b",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T23:37:09.000Z",
+   "status": "success",
+   "itemsFound": 39,
+   "newItems": 30,
+   "duplicates": 9,
+   "durationMs": 74521
+  },
+  {
+   "id": "run_003a",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T22:37:23.000Z",
+   "status": "success",
+   "itemsFound": 24,
+   "newItems": 18,
+   "duplicates": 6,
+   "durationMs": 124241
+  },
+  {
+   "id": "run_0017",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-15T21:37:30.000Z",
+   "status": "success",
+   "itemsFound": 86,
+   "newItems": 63,
+   "duplicates": 23,
+   "durationMs": 61197
+  },
+  {
+   "id": "run_006n",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-15T21:37:24.000Z",
+   "status": "success",
+   "itemsFound": 80,
+   "newItems": 59,
+   "duplicates": 21,
+   "durationMs": 76795
+  },
+  {
+   "id": "run_0039",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T21:37:04.000Z",
+   "status": "success",
+   "itemsFound": 32,
+   "newItems": 25,
+   "duplicates": 7,
+   "durationMs": 53742
+  },
+  {
+   "id": "run_0038",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T20:37:58.000Z",
+   "status": "success",
+   "itemsFound": 21,
+   "newItems": 18,
+   "duplicates": 3,
+   "durationMs": 43756
+  },
+  {
+   "id": "run_0037",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T19:37:48.000Z",
+   "status": "success",
+   "itemsFound": 35,
+   "newItems": 31,
+   "duplicates": 4,
+   "durationMs": 23793
+  },
+  {
+   "id": "run_0036",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T18:38:14.000Z",
+   "status": "success",
+   "itemsFound": 9,
+   "newItems": 7,
+   "duplicates": 2,
+   "durationMs": 48225
+  },
+  {
+   "id": "run_0035",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T17:38:16.000Z",
+   "status": "success",
+   "itemsFound": 33,
+   "newItems": 29,
+   "duplicates": 4,
+   "durationMs": 47483
+  },
+  {
+   "id": "run_0034",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T16:38:18.000Z",
+   "status": "success",
+   "itemsFound": 33,
+   "newItems": 30,
+   "duplicates": 3,
+   "durationMs": 76075
+  },
+  {
+   "id": "run_0016",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-15T15:38:29.000Z",
+   "status": "success",
+   "itemsFound": 44,
+   "newItems": 33,
+   "duplicates": 11,
+   "durationMs": 76607
+  },
+  {
+   "id": "run_006m",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-15T15:37:23.000Z",
+   "status": "success",
+   "itemsFound": 63,
+   "newItems": 52,
+   "duplicates": 11,
+   "durationMs": 66112
+  },
+  {
+   "id": "run_0033",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T15:37:22.000Z",
+   "status": "success",
+   "itemsFound": 36,
+   "newItems": 28,
+   "duplicates": 8,
+   "durationMs": 127519
+  },
+  {
+   "id": "run_0032",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T14:37:37.000Z",
+   "status": "success",
+   "itemsFound": 14,
+   "newItems": 10,
+   "duplicates": 4,
+   "durationMs": 36849
+  },
+  {
+   "id": "run_0031",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T13:38:16.000Z",
+   "status": "success",
+   "itemsFound": 20,
+   "newItems": 15,
+   "duplicates": 5,
+   "durationMs": 120583
+  },
+  {
+   "id": "run_0030",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T12:38:00.000Z",
+   "status": "success",
+   "itemsFound": 23,
+   "newItems": 19,
+   "duplicates": 4,
+   "durationMs": 138707
+  },
+  {
+   "id": "run_002z",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T11:37:11.000Z",
+   "status": "success",
+   "itemsFound": 22,
+   "newItems": 17,
+   "duplicates": 5,
+   "durationMs": 42188
+  },
+  {
+   "id": "run_002y",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T10:37:58.000Z",
+   "status": "success",
+   "itemsFound": 29,
+   "newItems": 23,
+   "duplicates": 6,
+   "durationMs": 19396
+  },
+  {
+   "id": "run_006l",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-15T09:38:26.000Z",
+   "status": "success",
+   "itemsFound": 88,
+   "newItems": 82,
+   "duplicates": 6,
+   "durationMs": 66447
+  },
+  {
+   "id": "run_007b",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-15T09:37:54.000Z",
+   "status": "failed",
+   "itemsFound": 0,
+   "newItems": 0,
+   "duplicates": 0,
+   "durationMs": 8826,
+   "error": "Upstream returned 503 Service Unavailable"
+  },
+  {
+   "id": "run_005v",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-15T09:37:36.000Z",
+   "status": "success",
+   "itemsFound": 364,
+   "newItems": 326,
+   "duplicates": 38,
+   "durationMs": 81889
+  },
+  {
+   "id": "run_0015",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-15T09:37:28.000Z",
+   "status": "success",
+   "itemsFound": 67,
+   "newItems": 58,
+   "duplicates": 9,
+   "durationMs": 82512
+  },
+  {
+   "id": "run_002x",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T09:37:03.000Z",
+   "status": "success",
+   "itemsFound": 28,
+   "newItems": 21,
+   "duplicates": 7,
+   "durationMs": 108146
+  },
+  {
+   "id": "run_002w",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T08:38:18.000Z",
+   "status": "failed",
+   "itemsFound": 2,
+   "newItems": 2,
+   "duplicates": 0,
+   "durationMs": 16694,
+   "error": "Partial results: comment pagination token expired"
+  },
+  {
+   "id": "run_002v",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T07:37:34.000Z",
+   "status": "success",
+   "itemsFound": 28,
+   "newItems": 25,
+   "duplicates": 3,
+   "durationMs": 39622
+  },
+  {
+   "id": "run_002u",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T06:37:32.000Z",
+   "status": "success",
+   "itemsFound": 35,
+   "newItems": 27,
+   "duplicates": 8,
+   "durationMs": 124378
+  },
+  {
+   "id": "run_002t",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T05:38:11.000Z",
+   "status": "success",
+   "itemsFound": 16,
+   "newItems": 13,
+   "duplicates": 3,
+   "durationMs": 130847
+  },
+  {
+   "id": "run_002s",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T04:37:44.000Z",
+   "status": "success",
+   "itemsFound": 14,
+   "newItems": 12,
+   "duplicates": 2,
+   "durationMs": 74463
+  },
+  {
+   "id": "run_006k",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-15T03:37:35.000Z",
+   "status": "success",
+   "itemsFound": 63,
+   "newItems": 55,
+   "duplicates": 8,
+   "durationMs": 119146
+  },
+  {
+   "id": "run_002r",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T03:37:09.000Z",
+   "status": "success",
+   "itemsFound": 33,
+   "newItems": 29,
+   "duplicates": 4,
+   "durationMs": 85127
+  },
+  {
+   "id": "run_0014",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-15T03:37:02.000Z",
+   "status": "success",
+   "itemsFound": 97,
+   "newItems": 92,
+   "duplicates": 5,
+   "durationMs": 81730
+  },
+  {
+   "id": "run_002q",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T02:37:25.000Z",
+   "status": "success",
+   "itemsFound": 15,
+   "newItems": 12,
+   "duplicates": 3,
+   "durationMs": 92239
+  },
+  {
+   "id": "run_002p",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T01:38:06.000Z",
+   "status": "success",
+   "itemsFound": 23,
+   "newItems": 20,
+   "duplicates": 3,
+   "durationMs": 90196
+  },
+  {
+   "id": "run_002o",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-15T00:38:11.000Z",
+   "status": "failed",
+   "itemsFound": 5,
+   "newItems": 5,
+   "duplicates": 0,
+   "durationMs": 28453,
+   "error": "Request timed out after 30s while fetching page 4"
+  },
+  {
+   "id": "run_002n",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T23:37:26.000Z",
+   "status": "success",
+   "itemsFound": 29,
+   "newItems": 27,
+   "duplicates": 2,
+   "durationMs": 102259
+  },
+  {
+   "id": "run_002m",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T22:37:27.000Z",
+   "status": "success",
+   "itemsFound": 10,
+   "newItems": 9,
+   "duplicates": 1,
+   "durationMs": 125999
+  },
+  {
+   "id": "run_0013",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-14T21:38:02.000Z",
+   "status": "success",
+   "itemsFound": 124,
+   "newItems": 110,
+   "duplicates": 14,
+   "durationMs": 84416
+  },
+  {
+   "id": "run_002l",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T21:37:30.000Z",
+   "status": "success",
+   "itemsFound": 23,
+   "newItems": 19,
+   "duplicates": 4,
+   "durationMs": 51997
+  },
+  {
+   "id": "run_006j",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-14T21:37:07.000Z",
+   "status": "success",
+   "itemsFound": 143,
+   "newItems": 128,
+   "duplicates": 15,
+   "durationMs": 132804
+  },
+  {
+   "id": "run_002k",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T20:37:40.000Z",
+   "status": "success",
+   "itemsFound": 39,
+   "newItems": 36,
+   "duplicates": 3,
+   "durationMs": 107962
+  },
+  {
+   "id": "run_002j",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T19:38:03.000Z",
+   "status": "success",
+   "itemsFound": 18,
+   "newItems": 15,
+   "duplicates": 3,
+   "durationMs": 23650
+  },
+  {
+   "id": "run_002i",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T18:37:35.000Z",
+   "status": "success",
+   "itemsFound": 15,
+   "newItems": 13,
+   "duplicates": 2,
+   "durationMs": 85003
+  },
+  {
+   "id": "run_002h",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T17:37:27.000Z",
+   "status": "success",
+   "itemsFound": 22,
+   "newItems": 16,
+   "duplicates": 6,
+   "durationMs": 122854
+  },
+  {
+   "id": "run_002g",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T16:38:08.000Z",
+   "status": "success",
+   "itemsFound": 24,
+   "newItems": 22,
+   "duplicates": 2,
+   "durationMs": 135633
+  },
+  {
+   "id": "run_002f",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T15:38:19.000Z",
+   "status": "success",
+   "itemsFound": 21,
+   "newItems": 15,
+   "duplicates": 6,
+   "durationMs": 16969
+  },
+  {
+   "id": "run_006i",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-14T15:38:03.000Z",
+   "status": "success",
+   "itemsFound": 121,
+   "newItems": 110,
+   "duplicates": 11,
+   "durationMs": 119745
+  },
+  {
+   "id": "run_0012",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-14T15:37:53.000Z",
+   "status": "success",
+   "itemsFound": 157,
+   "newItems": 113,
+   "duplicates": 44,
+   "durationMs": 78659
+  },
+  {
+   "id": "run_002e",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T14:37:19.000Z",
+   "status": "success",
+   "itemsFound": 10,
+   "newItems": 9,
+   "duplicates": 1,
+   "durationMs": 78401
+  },
+  {
+   "id": "run_002d",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T13:37:27.000Z",
+   "status": "success",
+   "itemsFound": 21,
+   "newItems": 18,
+   "duplicates": 3,
+   "durationMs": 86510
+  },
+  {
+   "id": "run_002c",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T12:37:37.000Z",
+   "status": "success",
+   "itemsFound": 18,
+   "newItems": 13,
+   "duplicates": 5,
+   "durationMs": 36538
+  },
+  {
+   "id": "run_002b",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T11:37:58.000Z",
+   "status": "success",
+   "itemsFound": 34,
+   "newItems": 25,
+   "duplicates": 9,
+   "durationMs": 66908
+  },
+  {
+   "id": "run_002a",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T10:37:53.000Z",
+   "status": "success",
+   "itemsFound": 26,
+   "newItems": 24,
+   "duplicates": 2,
+   "durationMs": 69099
+  },
+  {
+   "id": "run_0029",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T09:38:06.000Z",
+   "status": "success",
+   "itemsFound": 22,
+   "newItems": 18,
+   "duplicates": 4,
+   "durationMs": 19931
+  },
+  {
+   "id": "run_006h",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-14T09:37:59.000Z",
+   "status": "success",
+   "itemsFound": 105,
+   "newItems": 88,
+   "duplicates": 17,
+   "durationMs": 55913
+  },
+  {
+   "id": "run_007a",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-14T09:37:58.000Z",
+   "status": "success",
+   "itemsFound": 390,
+   "newItems": 298,
+   "duplicates": 92,
+   "durationMs": 34749
+  },
+  {
+   "id": "run_005u",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-14T09:37:30.000Z",
+   "status": "success",
+   "itemsFound": 142,
+   "newItems": 132,
+   "duplicates": 10,
+   "durationMs": 14895
+  },
+  {
+   "id": "run_0011",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-14T09:37:24.000Z",
+   "status": "success",
+   "itemsFound": 49,
+   "newItems": 42,
+   "duplicates": 7,
+   "durationMs": 80188
+  },
+  {
+   "id": "run_0028",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T08:37:01.000Z",
+   "status": "success",
+   "itemsFound": 30,
+   "newItems": 27,
+   "duplicates": 3,
+   "durationMs": 15875
+  },
+  {
+   "id": "run_0027",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T07:38:27.000Z",
+   "status": "success",
+   "itemsFound": 17,
+   "newItems": 15,
+   "duplicates": 2,
+   "durationMs": 36442
+  },
+  {
+   "id": "run_0026",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T06:38:06.000Z",
+   "status": "success",
+   "itemsFound": 16,
+   "newItems": 15,
+   "duplicates": 1,
+   "durationMs": 68803
+  },
+  {
+   "id": "run_0025",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T05:37:56.000Z",
+   "status": "success",
+   "itemsFound": 13,
+   "newItems": 10,
+   "duplicates": 3,
+   "durationMs": 115920
+  },
+  {
+   "id": "run_0024",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T04:38:07.000Z",
+   "status": "success",
+   "itemsFound": 27,
+   "newItems": 22,
+   "duplicates": 5,
+   "durationMs": 88082
+  },
+  {
+   "id": "run_0010",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-14T03:37:59.000Z",
+   "status": "success",
+   "itemsFound": 79,
+   "newItems": 70,
+   "duplicates": 9,
+   "durationMs": 45601
+  },
+  {
+   "id": "run_006g",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-14T03:37:53.000Z",
+   "status": "success",
+   "itemsFound": 112,
+   "newItems": 93,
+   "duplicates": 19,
+   "durationMs": 136727
+  },
+  {
+   "id": "run_0023",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T03:37:40.000Z",
+   "status": "success",
+   "itemsFound": 15,
+   "newItems": 12,
+   "duplicates": 3,
+   "durationMs": 130878
+  },
+  {
+   "id": "run_0022",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T02:38:12.000Z",
+   "status": "success",
+   "itemsFound": 24,
+   "newItems": 22,
+   "duplicates": 2,
+   "durationMs": 88915
+  },
+  {
+   "id": "run_0021",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T01:37:46.000Z",
+   "status": "success",
+   "itemsFound": 25,
+   "newItems": 23,
+   "duplicates": 2,
+   "durationMs": 126867
+  },
+  {
+   "id": "run_0020",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-14T00:37:16.000Z",
+   "status": "success",
+   "itemsFound": 30,
+   "newItems": 24,
+   "duplicates": 6,
+   "durationMs": 47470
+  },
+  {
+   "id": "run_001z",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T23:38:12.000Z",
+   "status": "success",
+   "itemsFound": 40,
+   "newItems": 29,
+   "duplicates": 11,
+   "durationMs": 46481
+  },
+  {
+   "id": "run_001y",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T22:38:18.000Z",
+   "status": "success",
+   "itemsFound": 14,
+   "newItems": 12,
+   "duplicates": 2,
+   "durationMs": 18895
+  },
+  {
+   "id": "run_000z",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-13T21:37:56.000Z",
+   "status": "success",
+   "itemsFound": 98,
+   "newItems": 90,
+   "duplicates": 8,
+   "durationMs": 29420
+  },
+  {
+   "id": "run_001x",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T21:37:54.000Z",
+   "status": "success",
+   "itemsFound": 14,
+   "newItems": 13,
+   "duplicates": 1,
+   "durationMs": 62604
+  },
+  {
+   "id": "run_006f",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-13T21:37:43.000Z",
+   "status": "success",
+   "itemsFound": 54,
+   "newItems": 39,
+   "duplicates": 15,
+   "durationMs": 105790
+  },
+  {
+   "id": "run_001w",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T20:38:10.000Z",
+   "status": "success",
+   "itemsFound": 36,
+   "newItems": 28,
+   "duplicates": 8,
+   "durationMs": 67771
+  },
+  {
+   "id": "run_001v",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T19:38:23.000Z",
+   "status": "success",
+   "itemsFound": 12,
+   "newItems": 9,
+   "duplicates": 3,
+   "durationMs": 134005
+  },
+  {
+   "id": "run_001u",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T18:37:27.000Z",
+   "status": "success",
+   "itemsFound": 15,
+   "newItems": 13,
+   "duplicates": 2,
+   "durationMs": 100912
+  },
+  {
+   "id": "run_001t",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T17:38:17.000Z",
+   "status": "success",
+   "itemsFound": 24,
+   "newItems": 19,
+   "duplicates": 5,
+   "durationMs": 58016
+  },
+  {
+   "id": "run_001s",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T16:37:32.000Z",
+   "status": "success",
+   "itemsFound": 27,
+   "newItems": 20,
+   "duplicates": 7,
+   "durationMs": 60993
+  },
+  {
+   "id": "run_000y",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-13T15:37:34.000Z",
+   "status": "success",
+   "itemsFound": 64,
+   "newItems": 46,
+   "duplicates": 18,
+   "durationMs": 55728
+  },
+  {
+   "id": "run_006e",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-13T15:37:28.000Z",
+   "status": "success",
+   "itemsFound": 74,
+   "newItems": 69,
+   "duplicates": 5,
+   "durationMs": 76364
+  },
+  {
+   "id": "run_001r",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T15:37:01.000Z",
+   "status": "success",
+   "itemsFound": 36,
+   "newItems": 27,
+   "duplicates": 9,
+   "durationMs": 69997
+  },
+  {
+   "id": "run_001q",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T14:37:23.000Z",
+   "status": "success",
+   "itemsFound": 34,
+   "newItems": 29,
+   "duplicates": 5,
+   "durationMs": 97657
+  },
+  {
+   "id": "run_001p",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T13:37:55.000Z",
+   "status": "success",
+   "itemsFound": 39,
+   "newItems": 32,
+   "duplicates": 7,
+   "durationMs": 108517
+  },
+  {
+   "id": "run_001o",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T12:37:58.000Z",
+   "status": "success",
+   "itemsFound": 23,
+   "newItems": 19,
+   "duplicates": 4,
+   "durationMs": 73386
+  },
+  {
+   "id": "run_001n",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T11:37:56.000Z",
+   "status": "success",
+   "itemsFound": 19,
+   "newItems": 14,
+   "duplicates": 5,
+   "durationMs": 14152
+  },
+  {
+   "id": "run_001m",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T10:37:36.000Z",
+   "status": "success",
+   "itemsFound": 33,
+   "newItems": 25,
+   "duplicates": 8,
+   "durationMs": 108304
+  },
+  {
+   "id": "run_0079",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-13T09:38:01.000Z",
+   "status": "failed",
+   "itemsFound": 0,
+   "newItems": 0,
+   "duplicates": 0,
+   "durationMs": 20545,
+   "error": "Upstream returned 503 Service Unavailable"
+  },
+  {
+   "id": "run_000x",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-13T09:37:53.000Z",
+   "status": "success",
+   "itemsFound": 44,
+   "newItems": 33,
+   "duplicates": 11,
+   "durationMs": 62689
+  },
+  {
+   "id": "run_001l",
+   "jobId": "job_ai_work",
+   "startedAt": "2026-12-13T09:37:42.000Z",
+   "status": "success",
+   "itemsFound": 119,
+   "newItems": 93,
+   "duplicates": 26,
+   "durationMs": 132322
+  },
+  {
+   "id": "run_005t",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-13T09:37:42.000Z",
+   "status": "success",
+   "itemsFound": 157,
+   "newItems": 126,
+   "duplicates": 31,
+   "durationMs": 129022
+  },
+  {
+   "id": "run_006d",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-13T09:37:14.000Z",
+   "status": "success",
+   "itemsFound": 67,
+   "newItems": 47,
+   "duplicates": 20,
+   "durationMs": 64479
+  },
+  {
+   "id": "run_000w",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-13T03:37:53.000Z",
+   "status": "success",
+   "itemsFound": 78,
+   "newItems": 70,
+   "duplicates": 8,
+   "durationMs": 35330
+  },
+  {
+   "id": "run_006c",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-13T03:37:51.000Z",
+   "status": "success",
+   "itemsFound": 77,
+   "newItems": 57,
+   "duplicates": 20,
+   "durationMs": 43348
+  },
+  {
+   "id": "run_000v",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-12T21:37:08.000Z",
+   "status": "failed",
+   "itemsFound": 5,
+   "newItems": 5,
+   "duplicates": 0,
+   "durationMs": 4346,
+   "error": "Source rate limit reached, will retry next run"
+  },
+  {
+   "id": "run_006b",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-12T21:37:04.000Z",
+   "status": "success",
+   "itemsFound": 122,
+   "newItems": 111,
+   "duplicates": 11,
+   "durationMs": 17241
+  },
+  {
+   "id": "run_006a",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-12T15:38:13.000Z",
+   "status": "success",
+   "itemsFound": 159,
+   "newItems": 131,
+   "duplicates": 28,
+   "durationMs": 117485
+  },
+  {
+   "id": "run_000u",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-12T15:38:08.000Z",
+   "status": "success",
+   "itemsFound": 86,
+   "newItems": 78,
+   "duplicates": 8,
+   "durationMs": 62703
+  },
+  {
+   "id": "run_000t",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-12T09:37:52.000Z",
+   "status": "success",
+   "itemsFound": 137,
+   "newItems": 120,
+   "duplicates": 17,
+   "durationMs": 120120
+  },
+  {
+   "id": "run_0069",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-12T09:37:37.000Z",
+   "status": "success",
+   "itemsFound": 48,
+   "newItems": 40,
+   "duplicates": 8,
+   "durationMs": 28153
+  },
+  {
+   "id": "run_0078",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-12T09:37:33.000Z",
+   "status": "success",
+   "itemsFound": 453,
+   "newItems": 319,
+   "duplicates": 134,
+   "durationMs": 21060
+  },
+  {
+   "id": "run_005s",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-12T09:37:26.000Z",
+   "status": "success",
+   "itemsFound": 327,
+   "newItems": 282,
+   "duplicates": 45,
+   "durationMs": 90776
+  },
+  {
+   "id": "run_0068",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-12T03:37:35.000Z",
+   "status": "success",
+   "itemsFound": 154,
+   "newItems": 132,
+   "duplicates": 22,
+   "durationMs": 80622
+  },
+  {
+   "id": "run_000s",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-12T03:37:14.000Z",
+   "status": "success",
+   "itemsFound": 66,
+   "newItems": 47,
+   "duplicates": 19,
+   "durationMs": 72245
+  },
+  {
+   "id": "run_0067",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-11T21:38:22.000Z",
+   "status": "success",
+   "itemsFound": 99,
+   "newItems": 70,
+   "duplicates": 29,
+   "durationMs": 22624
+  },
+  {
+   "id": "run_000r",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-11T21:37:07.000Z",
+   "status": "success",
+   "itemsFound": 126,
+   "newItems": 111,
+   "duplicates": 15,
+   "durationMs": 93434
+  },
+  {
+   "id": "run_000q",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-11T15:37:54.000Z",
+   "status": "success",
+   "itemsFound": 75,
+   "newItems": 64,
+   "duplicates": 11,
+   "durationMs": 62492
+  },
+  {
+   "id": "run_0066",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-11T15:37:51.000Z",
+   "status": "success",
+   "itemsFound": 140,
+   "newItems": 117,
+   "duplicates": 23,
+   "durationMs": 63446
+  },
+  {
+   "id": "run_0077",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-11T09:37:59.000Z",
+   "status": "success",
+   "itemsFound": 487,
+   "newItems": 437,
+   "duplicates": 50,
+   "durationMs": 62603
+  },
+  {
+   "id": "run_005r",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-11T09:37:38.000Z",
+   "status": "success",
+   "itemsFound": 195,
+   "newItems": 184,
+   "duplicates": 11,
+   "durationMs": 53820
+  },
+  {
+   "id": "run_0065",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-11T09:37:15.000Z",
+   "status": "success",
+   "itemsFound": 120,
+   "newItems": 100,
+   "duplicates": 20,
+   "durationMs": 53588
+  },
+  {
+   "id": "run_000p",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-11T09:37:08.000Z",
+   "status": "success",
+   "itemsFound": 137,
+   "newItems": 116,
+   "duplicates": 21,
+   "durationMs": 60723
+  },
+  {
+   "id": "run_0064",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-11T03:38:12.000Z",
+   "status": "success",
+   "itemsFound": 146,
+   "newItems": 137,
+   "duplicates": 9,
+   "durationMs": 113190
+  },
+  {
+   "id": "run_000o",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-11T03:37:41.000Z",
+   "status": "success",
+   "itemsFound": 64,
+   "newItems": 59,
+   "duplicates": 5,
+   "durationMs": 84569
+  },
+  {
+   "id": "run_000n",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-10T21:38:12.000Z",
+   "status": "success",
+   "itemsFound": 104,
+   "newItems": 96,
+   "duplicates": 8,
+   "durationMs": 33897
+  },
+  {
+   "id": "run_0063",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-10T21:37:50.000Z",
+   "status": "success",
+   "itemsFound": 48,
+   "newItems": 37,
+   "duplicates": 11,
+   "durationMs": 112633
+  },
+  {
+   "id": "run_0062",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-10T15:38:09.000Z",
+   "status": "success",
+   "itemsFound": 64,
+   "newItems": 49,
+   "duplicates": 15,
+   "durationMs": 126435
+  },
+  {
+   "id": "run_000m",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-10T15:37:57.000Z",
+   "status": "success",
+   "itemsFound": 72,
+   "newItems": 51,
+   "duplicates": 21,
+   "durationMs": 103380
+  },
+  {
+   "id": "run_0076",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-10T09:38:08.000Z",
+   "status": "success",
+   "itemsFound": 175,
+   "newItems": 145,
+   "duplicates": 30,
+   "durationMs": 94655
+  },
+  {
+   "id": "run_005q",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-10T09:37:55.000Z",
+   "status": "success",
+   "itemsFound": 162,
+   "newItems": 118,
+   "duplicates": 44,
+   "durationMs": 118552
+  },
+  {
+   "id": "run_0061",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-10T09:37:54.000Z",
+   "status": "success",
+   "itemsFound": 38,
+   "newItems": 30,
+   "duplicates": 8,
+   "durationMs": 16505
+  },
+  {
+   "id": "run_000l",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-10T09:37:21.000Z",
+   "status": "success",
+   "itemsFound": 109,
+   "newItems": 84,
+   "duplicates": 25,
+   "durationMs": 101717
+  },
+  {
+   "id": "run_0060",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-10T03:37:27.000Z",
+   "status": "success",
+   "itemsFound": 122,
+   "newItems": 112,
+   "duplicates": 10,
+   "durationMs": 15901
+  },
+  {
+   "id": "run_000k",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-10T03:37:13.000Z",
+   "status": "success",
+   "itemsFound": 146,
+   "newItems": 106,
+   "duplicates": 40,
+   "durationMs": 22319
+  },
+  {
+   "id": "run_000j",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-09T21:38:21.000Z",
+   "status": "success",
+   "itemsFound": 146,
+   "newItems": 103,
+   "duplicates": 43,
+   "durationMs": 59284
+  },
+  {
+   "id": "run_005z",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-09T21:37:35.000Z",
+   "status": "success",
+   "itemsFound": 156,
+   "newItems": 143,
+   "duplicates": 13,
+   "durationMs": 58511
+  },
+  {
+   "id": "run_005y",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-09T15:37:59.000Z",
+   "status": "success",
+   "itemsFound": 123,
+   "newItems": 101,
+   "duplicates": 22,
+   "durationMs": 131392
+  },
+  {
+   "id": "run_000i",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-09T15:37:06.000Z",
+   "status": "success",
+   "itemsFound": 77,
+   "newItems": 55,
+   "duplicates": 22,
+   "durationMs": 28837
+  },
+  {
+   "id": "run_000h",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-09T09:37:57.000Z",
+   "status": "failed",
+   "itemsFound": 4,
+   "newItems": 4,
+   "duplicates": 0,
+   "durationMs": 26891,
+   "error": "Upstream returned 503 Service Unavailable"
+  },
+  {
+   "id": "run_0075",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-09T09:37:51.000Z",
+   "status": "success",
+   "itemsFound": 556,
+   "newItems": 423,
+   "duplicates": 133,
+   "durationMs": 50883
+  },
+  {
+   "id": "run_005p",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-09T09:37:30.000Z",
+   "status": "success",
+   "itemsFound": 401,
+   "newItems": 288,
+   "duplicates": 113,
+   "durationMs": 50361
+  },
+  {
+   "id": "run_005x",
+   "jobId": "job_nobuy",
+   "startedAt": "2026-12-09T09:37:25.000Z",
+   "status": "failed",
+   "itemsFound": 2,
+   "newItems": 2,
+   "duplicates": 0,
+   "durationMs": 14073,
+   "error": "Request timed out after 30s while fetching page 4"
+  },
+  {
+   "id": "run_000g",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-09T03:37:46.000Z",
+   "status": "success",
+   "itemsFound": 137,
+   "newItems": 124,
+   "duplicates": 13,
+   "durationMs": 17131
+  },
+  {
+   "id": "run_000f",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-08T21:38:30.000Z",
+   "status": "success",
+   "itemsFound": 115,
+   "newItems": 99,
+   "duplicates": 16,
+   "durationMs": 31113
+  },
+  {
+   "id": "run_000e",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-08T15:38:25.000Z",
+   "status": "success",
+   "itemsFound": 46,
+   "newItems": 33,
+   "duplicates": 13,
+   "durationMs": 89195
+  },
+  {
+   "id": "run_005o",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-08T09:37:42.000Z",
+   "status": "success",
+   "itemsFound": 374,
+   "newItems": 286,
+   "duplicates": 88,
+   "durationMs": 90895
+  },
+  {
+   "id": "run_0074",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-08T09:37:24.000Z",
+   "status": "failed",
+   "itemsFound": 3,
+   "newItems": 3,
+   "duplicates": 0,
+   "durationMs": 6265,
+   "error": "Request timed out after 30s while fetching page 4"
+  },
+  {
+   "id": "run_000d",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-08T09:37:07.000Z",
+   "status": "success",
+   "itemsFound": 85,
+   "newItems": 80,
+   "duplicates": 5,
+   "durationMs": 22024
+  },
+  {
+   "id": "run_000c",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-08T03:38:16.000Z",
+   "status": "success",
+   "itemsFound": 41,
+   "newItems": 33,
+   "duplicates": 8,
+   "durationMs": 76105
+  },
+  {
+   "id": "run_000b",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-07T21:38:20.000Z",
+   "status": "success",
+   "itemsFound": 150,
+   "newItems": 125,
+   "duplicates": 25,
+   "durationMs": 37662
+  },
+  {
+   "id": "run_000a",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-07T15:38:02.000Z",
+   "status": "success",
+   "itemsFound": 124,
+   "newItems": 98,
+   "duplicates": 26,
+   "durationMs": 22897
+  },
+  {
+   "id": "run_005n",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-07T09:38:17.000Z",
+   "status": "failed",
+   "itemsFound": 1,
+   "newItems": 1,
+   "duplicates": 0,
+   "durationMs": 6565,
+   "error": "Partial results: comment pagination token expired"
+  },
+  {
+   "id": "run_0009",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-07T09:37:55.000Z",
+   "status": "success",
+   "itemsFound": 46,
+   "newItems": 35,
+   "duplicates": 11,
+   "durationMs": 86439
+  },
+  {
+   "id": "run_0073",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-07T09:37:09.000Z",
+   "status": "success",
+   "itemsFound": 347,
+   "newItems": 286,
+   "duplicates": 61,
+   "durationMs": 65075
+  },
+  {
+   "id": "run_0008",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-07T03:38:05.000Z",
+   "status": "success",
+   "itemsFound": 155,
+   "newItems": 147,
+   "duplicates": 8,
+   "durationMs": 20936
+  },
+  {
+   "id": "run_0007",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-06T21:38:01.000Z",
+   "status": "success",
+   "itemsFound": 148,
+   "newItems": 106,
+   "duplicates": 42,
+   "durationMs": 24306
+  },
+  {
+   "id": "run_0006",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-06T15:38:09.000Z",
+   "status": "success",
+   "itemsFound": 75,
+   "newItems": 59,
+   "duplicates": 16,
+   "durationMs": 42636
+  },
+  {
+   "id": "run_0005",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-06T09:37:56.000Z",
+   "status": "success",
+   "itemsFound": 157,
+   "newItems": 144,
+   "duplicates": 13,
+   "durationMs": 44113
+  },
+  {
+   "id": "run_005m",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-06T09:37:24.000Z",
+   "status": "success",
+   "itemsFound": 279,
+   "newItems": 204,
+   "duplicates": 75,
+   "durationMs": 55308
+  },
+  {
+   "id": "run_0072",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-06T09:37:00.000Z",
+   "status": "success",
+   "itemsFound": 503,
+   "newItems": 438,
+   "duplicates": 65,
+   "durationMs": 21013
+  },
+  {
+   "id": "run_0004",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-06T03:37:47.000Z",
+   "status": "success",
+   "itemsFound": 49,
+   "newItems": 42,
+   "duplicates": 7,
+   "durationMs": 46493
+  },
+  {
+   "id": "run_0003",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-05T21:37:25.000Z",
+   "status": "success",
+   "itemsFound": 70,
+   "newItems": 52,
+   "duplicates": 18,
+   "durationMs": 36643
+  },
+  {
+   "id": "run_0002",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-05T15:38:24.000Z",
+   "status": "success",
+   "itemsFound": 140,
+   "newItems": 117,
+   "duplicates": 23,
+   "durationMs": 44325
+  },
+  {
+   "id": "run_0001",
+   "jobId": "job_grocery",
+   "startedAt": "2026-12-05T09:38:13.000Z",
+   "status": "success",
+   "itemsFound": 204,
+   "newItems": 169,
+   "duplicates": 35,
+   "durationMs": 17593
+  },
+  {
+   "id": "run_0071",
+   "jobId": "job_rto",
+   "startedAt": "2026-12-05T09:37:43.000Z",
+   "status": "success",
+   "itemsFound": 930,
+   "newItems": 697,
+   "duplicates": 233,
+   "durationMs": 22759
+  },
+  {
+   "id": "run_005l",
+   "jobId": "job_dating",
+   "startedAt": "2026-12-05T09:37:25.000Z",
+   "status": "success",
+   "itemsFound": 858,
+   "newItems": 668,
+   "duplicates": 190,
+   "durationMs": 120766
+  }
+ ]
+}

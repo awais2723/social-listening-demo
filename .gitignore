@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+
+# unrelated agent tooling (telemetry hooks), not part of this project
+.github/modernize/

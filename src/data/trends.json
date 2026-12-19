@@ -1,0 +1,8333 @@
+{
+ "generatedAt": "2026-12-19T09:37:00.000Z",
+ "terms": [
+  {
+   "term": "grocery prices",
+   "type": "keyword",
+   "topic": "Consumer behavior",
+   "related": [
+    "#groceryprices",
+    "#groceryhaul",
+    "#shrinkflation"
+   ],
+   "firstSeen": "2026-11-22T19:14:12.799Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "shrinkflation",
+   "type": "keyword",
+   "topic": "Consumer behavior",
+   "related": [
+    "#groceryhaul",
+    "#groceryprices",
+    "#shrinkflation"
+   ],
+   "firstSeen": "2026-11-26T12:56:40.047Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 3,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#groceryprices",
+   "type": "hashtag",
+   "topic": "Consumer behavior",
+   "related": [
+    "#groceryhaul",
+    "#shrinkflation",
+    "grocery prices",
+    "budget",
+    "shrinkflation"
+   ],
+   "firstSeen": "2026-11-27T04:41:42.362Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#groceryhaul",
+   "type": "hashtag",
+   "topic": "Consumer behavior",
+   "related": [
+    "#groceryprices",
+    "#shrinkflation",
+    "grocery prices",
+    "shrinkflation",
+    "budget"
+   ],
+   "firstSeen": "2026-11-26T12:56:40.047Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#shrinkflation",
+   "type": "hashtag",
+   "topic": "Consumer behavior",
+   "related": [
+    "#groceryhaul",
+    "#groceryprices",
+    "grocery prices",
+    "budget",
+    "shrinkflation"
+   ],
+   "firstSeen": "2026-11-26T12:56:40.047Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "ai tools",
+   "type": "keyword",
+   "topic": "Technology",
+   "related": [
+    "#techtok",
+    "#aitools",
+    "#worktok",
+    "automation"
+   ],
+   "firstSeen": "2026-11-20T01:50:18.592Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 2,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 1,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 3,
+     "tiktok": 1
+    }
+   ]
+  },
+  {
+   "term": "automation",
+   "type": "keyword",
+   "topic": "Technology",
+   "related": [
+    "#aitools",
+    "ai tools",
+    "#worktok",
+    "#techtok"
+   ],
+   "firstSeen": "2026-11-20T05:38:43.539Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 2,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 1,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 3,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#aitools",
+   "type": "hashtag",
+   "topic": "Technology",
+   "related": [
+    "ai tools",
+    "#worktok",
+    "#techtok",
+    "automation"
+   ],
+   "firstSeen": "2026-11-20T05:58:54.630Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#techtok",
+   "type": "hashtag",
+   "topic": "Technology",
+   "related": [
+    "ai tools",
+    "#worktok",
+    "#aitools",
+    "automation"
+   ],
+   "firstSeen": "2026-11-20T17:02:27.415Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 1
+    }
+   ]
+  },
+  {
+   "term": "#worktok",
+   "type": "hashtag",
+   "topic": "Technology",
+   "related": [
+    "#aitools",
+    "ai tools",
+    "#techtok",
+    "automation"
+   ],
+   "firstSeen": "2026-11-20T05:58:54.630Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "ai agent",
+   "type": "keyword",
+   "topic": "Technology",
+   "related": [
+    "#aiagents"
+   ],
+   "firstSeen": "2026-12-13T18:06:58.079Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 2,
+     "tiktok": 5
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 8,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 3,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 4,
+     "tiktok": 7
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 4,
+     "tiktok": 4
+    }
+   ]
+  },
+  {
+   "term": "#aiagents",
+   "type": "hashtag",
+   "topic": "Technology",
+   "related": [
+    "ai agent"
+   ],
+   "firstSeen": "2026-12-13T18:06:58.079Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 4
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 5
+    }
+   ]
+  },
+  {
+   "term": "dating apps",
+   "type": "keyword",
+   "topic": "Relationships",
+   "related": [
+    "swipe fatigue",
+    "#datingapps",
+    "#swipefatigue",
+    "#datingtok"
+   ],
+   "firstSeen": "2026-11-19T09:59:56.707Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 1,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "swipe fatigue",
+   "type": "keyword",
+   "topic": "Relationships",
+   "related": [
+    "dating apps",
+    "#datingtok",
+    "#swipefatigue",
+    "#datingapps"
+   ],
+   "firstSeen": "2026-11-22T15:02:46.121Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#datingapps",
+   "type": "hashtag",
+   "topic": "Relationships",
+   "related": [
+    "#swipefatigue",
+    "#datingtok",
+    "dating apps",
+    "swipe fatigue"
+   ],
+   "firstSeen": "2026-11-30T03:58:58.583Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#datingtok",
+   "type": "hashtag",
+   "topic": "Relationships",
+   "related": [
+    "#swipefatigue",
+    "#datingapps",
+    "swipe fatigue",
+    "dating apps"
+   ],
+   "firstSeen": "2026-12-04T05:18:19.728Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#swipefatigue",
+   "type": "hashtag",
+   "topic": "Relationships",
+   "related": [
+    "#datingapps",
+    "#datingtok",
+    "swipe fatigue",
+    "dating apps"
+   ],
+   "firstSeen": "2026-11-28T00:30:19.447Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "run club",
+   "type": "keyword",
+   "topic": "Relationships",
+   "related": [
+    "#runclubdating",
+    "viral"
+   ],
+   "firstSeen": "2026-12-14T11:20:39.827Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 3,
+     "tiktok": 6
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 5
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 4,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 17,
+     "tiktok": 9
+    }
+   ]
+  },
+  {
+   "term": "#runclubdating",
+   "type": "hashtag",
+   "topic": "Relationships",
+   "related": [
+    "run club"
+   ],
+   "firstSeen": "2026-12-14T11:20:39.827Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 4
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 1
+    }
+   ]
+  },
+  {
+   "term": "budget",
+   "type": "keyword",
+   "topic": "Consumer behavior",
+   "related": [
+    "#cashstuffing",
+    "#groceryprices",
+    "#groceryhaul",
+    "#shrinkflation",
+    "#budgettok"
+   ],
+   "firstSeen": "2026-11-21T06:46:45.842Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 3,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 3,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 2,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 6,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "cash stuffing",
+   "type": "keyword",
+   "topic": "Consumer behavior",
+   "related": [
+    "#cashstuffing",
+    "#genzfinance",
+    "#budgettok"
+   ],
+   "firstSeen": "2026-11-21T13:23:19.083Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 3,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 3,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#budgettok",
+   "type": "hashtag",
+   "topic": "Consumer behavior",
+   "related": [
+    "#cashstuffing",
+    "#genzfinance",
+    "budget",
+    "cash stuffing"
+   ],
+   "firstSeen": "2026-11-20T09:59:41.551Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#cashstuffing",
+   "type": "hashtag",
+   "topic": "Consumer behavior",
+   "related": [
+    "#genzfinance",
+    "#budgettok",
+    "budget",
+    "cash stuffing"
+   ],
+   "firstSeen": "2026-11-20T09:59:41.551Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#genzfinance",
+   "type": "hashtag",
+   "topic": "Consumer behavior",
+   "related": [
+    "#cashstuffing",
+    "#budgettok",
+    "budget",
+    "cash stuffing",
+    "rent"
+   ],
+   "firstSeen": "2026-11-20T09:59:41.551Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "no-buy",
+   "type": "keyword",
+   "topic": "Consumer behavior",
+   "related": [
+    "#nobuy2027"
+   ],
+   "firstSeen": "2026-12-13T20:12:40.439Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 6,
+     "tiktok": 9
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 1,
+     "tiktok": 12
+    }
+   ]
+  },
+  {
+   "term": "#nobuy2027",
+   "type": "hashtag",
+   "topic": "Consumer behavior",
+   "related": [
+    "no-buy"
+   ],
+   "firstSeen": "2026-12-13T20:12:40.439Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 1,
+     "tiktok": 4
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 8
+    }
+   ]
+  },
+  {
+   "term": "return to office",
+   "type": "keyword",
+   "topic": "Social issues",
+   "related": [
+    "commute",
+    "#rto",
+    "#wfh",
+    "#corporatetok"
+   ],
+   "firstSeen": "2026-11-19T14:38:20.535Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 1,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "commute",
+   "type": "keyword",
+   "topic": "Social issues",
+   "related": [
+    "#corporatetok",
+    "#wfh",
+    "#rto",
+    "return to office"
+   ],
+   "firstSeen": "2026-11-19T11:44:34.770Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 3,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 1,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#rto",
+   "type": "hashtag",
+   "topic": "Social issues",
+   "related": [
+    "commute",
+    "#wfh",
+    "return to office",
+    "#corporatetok"
+   ],
+   "firstSeen": "2026-11-19T17:22:34.770Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#corporatetok",
+   "type": "hashtag",
+   "topic": "Social issues",
+   "related": [
+    "commute",
+    "#wfh",
+    "#rto",
+    "return to office"
+   ],
+   "firstSeen": "2026-11-19T11:44:34.770Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#wfh",
+   "type": "hashtag",
+   "topic": "Social issues",
+   "related": [
+    "#corporatetok",
+    "commute",
+    "#rto",
+    "return to office"
+   ],
+   "firstSeen": "2026-11-19T11:44:34.770Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "rent",
+   "type": "keyword",
+   "topic": "Social issues",
+   "related": [
+    "#renttok",
+    "budget",
+    "#housingcrisis",
+    "#genzfinance"
+   ],
+   "firstSeen": "2026-11-20T17:00:30.217Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 2,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 5,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 3,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 2,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 3,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 3,
+     "tiktok": 1
+    }
+   ]
+  },
+  {
+   "term": "housing",
+   "type": "keyword",
+   "topic": "Social issues",
+   "related": [
+    "#renttok",
+    "#housingcrisis"
+   ],
+   "firstSeen": "2026-11-22T05:41:17.499Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#renttok",
+   "type": "hashtag",
+   "topic": "Social issues",
+   "related": [
+    "#housingcrisis",
+    "housing",
+    "rent"
+   ],
+   "firstSeen": "2026-11-22T05:41:17.499Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 4
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 1
+    }
+   ]
+  },
+  {
+   "term": "#housingcrisis",
+   "type": "hashtag",
+   "topic": "Social issues",
+   "related": [
+    "#renttok",
+    "rent",
+    "housing"
+   ],
+   "firstSeen": "2026-11-30T20:00:55.493Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 1
+    }
+   ]
+  },
+  {
+   "term": "finale",
+   "type": "keyword",
+   "topic": "Pop culture",
+   "related": [
+    "#awardseason",
+    "#holidaymovies",
+    "#popculturetea"
+   ],
+   "firstSeen": "2026-11-23T03:09:57.446Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 1,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "holiday movie",
+   "type": "keyword",
+   "topic": "Pop culture",
+   "related": [
+    "#holidaymovies",
+    "#awardseason",
+    "#popculturetea"
+   ],
+   "firstSeen": "2026-11-23T18:05:10.365Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#popculturetea",
+   "type": "hashtag",
+   "topic": "Pop culture",
+   "related": [
+    "#awardseason",
+    "#holidaymovies",
+    "finale",
+    "holiday movie"
+   ],
+   "firstSeen": "2026-11-29T02:17:54.537Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#holidaymovies",
+   "type": "hashtag",
+   "topic": "Pop culture",
+   "related": [
+    "#awardseason",
+    "finale",
+    "#popculturetea",
+    "holiday movie"
+   ],
+   "firstSeen": "2026-11-29T02:17:54.537Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#awardseason",
+   "type": "hashtag",
+   "topic": "Pop culture",
+   "related": [
+    "#holidaymovies",
+    "finale",
+    "#popculturetea",
+    "holiday movie"
+   ],
+   "firstSeen": "2026-11-25T01:33:20.142Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "dupe",
+   "type": "keyword",
+   "topic": "Lifestyle",
+   "related": [
+    "#tiktokmademebuyit",
+    "#dupes",
+    "#founditonline"
+   ],
+   "firstSeen": "2026-11-20T18:08:58.383Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 2,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 4
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 3,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 2,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "viral",
+   "type": "keyword",
+   "topic": "Lifestyle",
+   "related": [
+    "#tiktokmademebuyit",
+    "#dupes",
+    "#founditonline",
+    "protein coffee",
+    "#proteincoffee"
+   ],
+   "firstSeen": "2026-11-20T15:07:58.383Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 4
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 4,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 1,
+     "tiktok": 2
+    }
+   ]
+  },
+  {
+   "term": "#tiktokmademebuyit",
+   "type": "hashtag",
+   "topic": "Lifestyle",
+   "related": [
+    "#founditonline",
+    "#dupes",
+    "dupe",
+    "viral"
+   ],
+   "firstSeen": "2026-11-22T00:25:58.857Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#dupes",
+   "type": "hashtag",
+   "topic": "Lifestyle",
+   "related": [
+    "#tiktokmademebuyit",
+    "#founditonline",
+    "dupe",
+    "viral"
+   ],
+   "firstSeen": "2026-11-22T00:25:58.857Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#founditonline",
+   "type": "hashtag",
+   "topic": "Lifestyle",
+   "related": [
+    "#tiktokmademebuyit",
+    "#dupes",
+    "dupe",
+    "viral"
+   ],
+   "firstSeen": "2026-11-22T00:25:58.857Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "protein coffee",
+   "type": "keyword",
+   "topic": "Lifestyle",
+   "related": [
+    "#proteincoffee",
+    "viral"
+   ],
+   "firstSeen": "2026-12-13T04:42:15.607Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 5,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 2,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 5,
+     "tiktok": 6
+    }
+   ]
+  },
+  {
+   "term": "#proteincoffee",
+   "type": "hashtag",
+   "topic": "Lifestyle",
+   "related": [
+    "protein coffee",
+    "viral"
+   ],
+   "firstSeen": "2026-12-16T19:23:52.070Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 1,
+     "tiktok": 7
+    }
+   ]
+  },
+  {
+   "term": "winter arc",
+   "type": "keyword",
+   "topic": "Lifestyle",
+   "related": [
+    "#winterarc",
+    "#selfcare"
+   ],
+   "firstSeen": "2026-11-19T18:27:32.842Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 1,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 1,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "seasonal depression",
+   "type": "keyword",
+   "topic": "Lifestyle",
+   "related": [],
+   "firstSeen": "2026-11-19T22:28:32.842Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 2,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 1,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#winterarc",
+   "type": "hashtag",
+   "topic": "Lifestyle",
+   "related": [
+    "winter arc",
+    "#selfcare"
+   ],
+   "firstSeen": "2026-11-24T02:47:37.645Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 1,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 2
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  },
+  {
+   "term": "#selfcare",
+   "type": "hashtag",
+   "topic": "Lifestyle",
+   "related": [
+    "winter arc",
+    "#winterarc"
+   ],
+   "firstSeen": "2026-11-24T05:48:37.645Z",
+   "daily": [
+    {
+     "date": "2026-11-20",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-21",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-22",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-23",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-24",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-26",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-27",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-28",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-11-29",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-01",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-02",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-03",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-04",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-05",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-07",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-08",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-09",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-11",
+     "reddit": 0,
+     "tiktok": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-13",
+     "reddit": 0,
+     "tiktok": 3
+    },
+    {
+     "date": "2026-12-14",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reddit": 0,
+     "tiktok": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reddit": 0,
+     "tiktok": 0
+    }
+   ]
+  }
+ ]
+}

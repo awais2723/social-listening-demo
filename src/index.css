@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Design tokens.
+ * The default `slate` scale is replaced by a warm, paper-like neutral and `indigo` by a muted cobalt,
+ * so every component picks up the same restrained palette.
+ */
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --color-slate-50: #fafaf8;
+  --color-slate-100: #f3f2ef;
+  --color-slate-200: #e5e3de;
+  --color-slate-300: #d2cfc8;
+  --color-slate-400: #a29f97;
+  --color-slate-500: #75726b;
+  --color-slate-600: #57554f;
+  --color-slate-700: #3f3d39;
+  --color-slate-800: #2a2926;
+  --color-slate-900: #1b1a18;
+  --color-slate-950: #121110;
+
+  --color-indigo-50: #eef2fd;
+  --color-indigo-100: #dce4fb;
+  --color-indigo-200: #bccbf6;
+  --color-indigo-300: #92a9ef;
+  --color-indigo-400: #6d89e6;
+  --color-indigo-500: #4a69d8;
+  --color-indigo-600: #3552c2;
+  --color-indigo-700: #2b429d;
+  --color-indigo-800: #26387d;
+  --color-indigo-900: #212f63;
+  --color-indigo-950: #151d3d;
+
+  --color-reddit: #ff4500;
+  --color-tiktok: #0e9fa8;
+}
+
+:root {
+  /* chart roles — light */
+  --c-reddit: #f04a0a;
+  --c-tiktok: #0e9fa8;
+  --c-pos: #2f8a4c;
+  --c-neu: #a8a59d;
+  --c-neg: #c8412f;
+  --c-accent: #3552c2;
+  --c-emerging: #c2560c;
+  --c-grid: #ecebe7;
+  --c-axis: #8a877f;
+  --c-surface: #ffffff;
+  color-scheme: light;
+}
+.dark {
+  --c-reddit: #ff6a2b;
+  --c-tiktok: #2bb6bd;
+  --c-pos: #4bb46c;
+  --c-neu: #6f6c66;
+  --c-neg: #e0614e;
+  --c-accent: #7d97ea;
+  --c-emerging: #f08a3c;
+  --c-grid: #26251f;
+  --c-axis: #8a877f;
+  --c-surface: #1b1a18;
+  color-scheme: dark;
+}
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-slate-100/60 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-200;
+  font-size: 14px;
+  font-feature-settings: "tnum" 0;
+}
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+
+/* recharts: recessive axes, no focus outline boxes on click */
+.recharts-cartesian-axis-tick-value { fill: var(--c-axis); font-size: 11px; font-family: var(--font-mono); }
+.recharts-label { font-family: var(--font-mono); }
+.axis-sans .recharts-yAxis-tick-labels .recharts-cartesian-axis-tick-value { font-family: var(--font-sans); font-size: 12px; }
+.recharts-surface:focus, .recharts-wrapper *:focus { outline: none; }
+
+mark.hl { @apply rounded-sm bg-amber-200/70 px-0.5 text-slate-900 dark:bg-amber-400/25 dark:text-amber-100; }
+
+.skeleton { @apply animate-pulse rounded-md bg-slate-200/70 dark:bg-slate-800; }
+
+/* motion stays quiet: a short fade, no bounce or lift */
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.fade-up { animation: fade-in .25s ease-out both; }
+@keyframes toast-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.toast-in { animation: toast-in .2s ease-out both; }
+@keyframes pop { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.pop { animation: pop .18s ease-out both; }
+@keyframes slide-in { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+.slide-in { animation: slide-in .22s cubic-bezier(.2,.8,.2,1) both; }
+
+.scrollbar-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { @apply rounded-full bg-slate-300 dark:bg-slate-700; }
+
+/* section labels between dashboard rows */
+.section-label { @apply mb-2 mt-1 text-xs font-medium text-slate-500 dark:text-slate-400; }

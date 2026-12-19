@@ -1,0 +1,203 @@
+{
+  "generatedAt": "2026-12-19T09:37:00.000Z",
+  "jobs": [
+    {
+      "includeKeywords": [
+        "grocery prices",
+        "shrinkflation",
+        "food inflation"
+      ],
+      "excludeKeywords": [
+        "giveaway"
+      ],
+      "hashtags": [
+        "#groceryprices",
+        "#shrinkflation"
+      ],
+      "platforms": [
+        "reddit",
+        "tiktok"
+      ],
+      "allReddit": false,
+      "subreddits": [
+        "r/GroceryWatchUS",
+        "r/FrugalNorth",
+        "r/BudgetMealsUSA"
+      ],
+      "tiktokMode": "hashtags",
+      "tiktokHashtags": [
+        "#groceryprices",
+        "#groceryhaul"
+      ],
+      "region": "both",
+      "startDate": "2026-12-05T09:37:00.000Z",
+      "endDate": null,
+      "backfill": "30d",
+      "includeComments": true,
+      "maxCommentsPerPost": 50,
+      "minEngagement": 0,
+      "createdAt": "2026-12-05T07:37:00.000Z",
+      "lastRunAt": "2026-12-19T03:38:11.000Z",
+      "nextRunAt": "2026-12-19T09:38:11.000Z",
+      "itemsCollected": 4440,
+      "id": "job_grocery",
+      "name": "Grocery inflation pulse",
+      "schedule": "every6h",
+      "status": "active"
+    },
+    {
+      "includeKeywords": [
+        "ai agent",
+        "ai tools",
+        "agentic",
+        "automation"
+      ],
+      "excludeKeywords": [],
+      "hashtags": [
+        "#aiagents",
+        "#aitools"
+      ],
+      "platforms": [
+        "reddit",
+        "tiktok"
+      ],
+      "allReddit": true,
+      "subreddits": [],
+      "tiktokMode": "keywords",
+      "tiktokHashtags": [],
+      "region": "both",
+      "startDate": "2026-12-13T09:37:00.000Z",
+      "endDate": null,
+      "backfill": "7d",
+      "includeComments": true,
+      "maxCommentsPerPost": 50,
+      "minEngagement": 10,
+      "createdAt": "2026-12-13T08:37:00.000Z",
+      "lastRunAt": "2026-12-19T08:38:26.000Z",
+      "nextRunAt": "2026-12-19T09:38:26.000Z",
+      "itemsCollected": 2650,
+      "id": "job_ai_work",
+      "name": "AI at work (agents & tools)",
+      "schedule": "hourly",
+      "status": "active"
+    },
+    {
+      "includeKeywords": [
+        "dating apps",
+        "swipe fatigue",
+        "run club"
+      ],
+      "excludeKeywords": [],
+      "hashtags": [
+        "#datingtok",
+        "#runclubdating"
+      ],
+      "platforms": [
+        "reddit",
+        "tiktok"
+      ],
+      "allReddit": true,
+      "subreddits": [],
+      "tiktokMode": "hashtags",
+      "tiktokHashtags": [
+        "#datingtok",
+        "#runclubdating",
+        "#swipefatigue"
+      ],
+      "region": "US",
+      "startDate": "2026-12-05T09:37:00.000Z",
+      "endDate": null,
+      "backfill": "7d",
+      "includeComments": true,
+      "maxCommentsPerPost": 50,
+      "minEngagement": 0,
+      "createdAt": "2026-12-05T07:37:00.000Z",
+      "lastRunAt": "2026-12-16T09:37:21.000Z",
+      "nextRunAt": null,
+      "itemsCollected": 2966,
+      "id": "job_dating",
+      "name": "Dating culture Q4",
+      "schedule": "daily",
+      "status": "paused"
+    },
+    {
+      "includeKeywords": [
+        "no-buy",
+        "budget",
+        "cash stuffing"
+      ],
+      "excludeKeywords": [],
+      "hashtags": [
+        "#nobuy2027",
+        "#budgettok",
+        "#cashstuffing"
+      ],
+      "platforms": [
+        "tiktok"
+      ],
+      "allReddit": true,
+      "subreddits": [],
+      "tiktokMode": "hashtags",
+      "tiktokHashtags": [
+        "#nobuy2027",
+        "#budgettok",
+        "#cashstuffing",
+        "#underconsumptioncore"
+      ],
+      "region": "both",
+      "startDate": "2026-12-09T09:37:00.000Z",
+      "endDate": null,
+      "backfill": "7d",
+      "includeComments": true,
+      "maxCommentsPerPost": 50,
+      "minEngagement": 0,
+      "createdAt": "2026-12-09T08:37:00.000Z",
+      "lastRunAt": "2026-12-19T03:38:17.000Z",
+      "nextRunAt": null,
+      "itemsCollected": 2911,
+      "id": "job_nobuy",
+      "name": "No-buy & budgeting — TikTok",
+      "schedule": "every6h",
+      "status": "failed"
+    },
+    {
+      "includeKeywords": [
+        "return to office",
+        "commute",
+        "hybrid"
+      ],
+      "excludeKeywords": [],
+      "hashtags": [
+        "#rto",
+        "#corporatetok"
+      ],
+      "platforms": [
+        "reddit",
+        "tiktok"
+      ],
+      "allReddit": false,
+      "subreddits": [
+        "r/OfficeReturnTalk",
+        "r/RemoteWorkersCA",
+        "r/WorkLifeTalk"
+      ],
+      "tiktokMode": "hashtags",
+      "tiktokHashtags": [],
+      "region": "both",
+      "startDate": "2026-11-28T09:37:00.000Z",
+      "endDate": "2026-12-17T09:37:00.000Z",
+      "backfill": "30d",
+      "includeComments": true,
+      "maxCommentsPerPost": 50,
+      "minEngagement": 0,
+      "createdAt": "2026-11-28T08:37:00.000Z",
+      "lastRunAt": "2026-12-17T09:38:25.000Z",
+      "nextRunAt": null,
+      "itemsCollected": 3606,
+      "id": "job_rto",
+      "name": "Return-to-office sentiment",
+      "schedule": "daily",
+      "status": "completed"
+    }
+  ]
+}
