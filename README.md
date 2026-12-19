@@ -8,6 +8,36 @@ A **frontend-only demo** of an AI-powered social listening tool. It shows how th
 
 > Everything in the dataset is fictional. Handles are random (`user_8f3a`), communities are invented, and the app never contacts Reddit, TikTok or any other service.
 
+## Getting started (for colleagues)
+
+Clone the repo and run it locally. You need **Node 20+** and **git** installed.
+
+```bash
+# 1. Clone
+git clone https://github.com/awais2723/social-listening-demo.git
+cd social-listening-demo
+
+# 2. Install dependencies (creates node_modules/, not committed)
+npm install
+
+# 3. Start the dev server
+npm run dev        # open http://localhost:5173
+```
+
+That's everything — the sample data is bundled in `src/data/`, so the dashboard
+works fully offline with no API keys, backend or configuration.
+
+To get the latest changes a teammate pushed:
+
+```bash
+git pull
+npm install        # only needed if package.json changed
+```
+
+> **Node version:** if `npm run dev` fails, check `node -v` is 20 or higher.
+> `node_modules/` and `dist/` are intentionally **not** in the repo — `npm install`
+> and `npm run build` recreate them.
+
 ## Run it
 
 Requires Node 20+.
@@ -67,6 +97,36 @@ The global filters in the top bar (date range, platform, region) apply to every 
 The generator uses a fixed seed, so output is reproducible. Use `npm run generate -- --seed 7` for a different dataset. It builds **four emerging trends** that spike in the last 3–5 days: *ai agent*, *run club*, *no-buy* and *protein coffee*. The steady themes include grocery prices, return-to-office, dating app fatigue, Gen Z budgeting, rent and viral dupes.
 
 At load time, all timestamps are shifted so the newest item lines up with "now". The demo stays current no matter when it is opened.
+
+## Pulling real Reddit data (`scripts/reddit_fetch.py`)
+
+`scripts/reddit_fetch.py` fetches real Reddit search / listing data through
+Reddit's **official OAuth API** — the supported, Terms-compliant way to read
+Reddit without a browser. It uses only the Python standard library (Python 3.9+),
+reads credentials from environment variables, and honors Reddit's published rate
+limits. It does **not** replay a browser session or bypass any bot protection.
+
+```bash
+export REDDIT_CLIENT_ID=xxxx
+export REDDIT_CLIENT_SECRET=xxxx
+# optional, to act as a user instead of app-only:
+export REDDIT_USERNAME=you
+export REDDIT_PASSWORD=yourpassword
+
+python3 scripts/reddit_fetch.py --query "grocery prices" --limit 200 --out src/data/reddit_live.json
+python3 scripts/reddit_fetch.py --subreddit FrugalNorth --sort new --limit 100
+```
+
+Output records match the dashboard's `Item` shape (`src/types.ts`), with
+`sentiment` / `topic` / `region` left `null` for a later classifier step rather
+than fabricated.
+
+> **Heads-up on access:** as of November 2025 Reddit **closed self-service API
+> app creation**. New OAuth credentials now require approval under Reddit's
+> Responsible Builder Policy, and the old "create app" form may show
+> *"Max clients have been reached"* even on accounts with no apps. Request access
+> through Reddit's Developer Platform before expecting this script to authenticate.
+> Never commit your client secret — keep it in environment variables only.
 
 ## Connecting a real API later
 
